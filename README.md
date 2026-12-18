@@ -1,105 +1,53 @@
-
-
 <div align="center">
 
 # Mesut Arslan
 
-### Fizyoterapist - Mobile & Full Stack Developer - Health Tech Builder
+**Physiotherapist & Indie Mobile / Full-Stack Builder**
 
-Klinik ihtiyaclari, operasyonel sorunlari ve kullanici deneyimini bir araya getirerek gercek hayatta kullanilan dijital urunler tasarliyorum.
+Building practical mobile apps, health-tech tools, and AI-assisted products shipped to real users.
 
-[![GitHub followers](https://img.shields.io/github/followers/mesutarslan44?style=social)](https://github.com/mesutarslan44)
-[![GitHub stars](https://img.shields.io/github/stars/mesutarslan44?style=social)](https://github.com/mesutarslan44)
+[![Google Play](https://img.shields.io/badge/Google_Play-30_Live_Apps-01875F?style=for-the-badge&logo=google-play&logoColor=white)](https://play.google.com/store/apps/developer?id=Mesut+Arslan)
+[![Portfolio](https://img.shields.io/badge/Website-mesutarslan44.github.io-111827?style=for-the-badge&logo=google-chrome&logoColor=white)](https://mesutarslan44.github.io)
+[![X](https://img.shields.io/badge/X-@Fzt__Mesut-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Fzt_Mesut)
 
 </div>
 
 ---
 
-### Neyi Farkli Yapiyorum
+### About
 
-- Saglik alanindan gelen bir gelistirici olarak problemi sahadan okuyup urune ceviriyorum.
-- Mobil uygulama, operasyon paneli ve kullanici deneyimi tarafini birlikte dusunuyorum.
-- Amacim sadece kod yazmak degil; tekrar tekrar kullanilacak, net problem cozen urunler cikarmak.
-
-### Odak Alanlarim
-
-- Health tech urunleri
-- Fizyoterapi ve klinik is akislari
-- React Native tabanli mobil uygulamalar
-- Operasyon paneli ve ic araclar
-- Secili fintech ve analiz urunleri
+- Practicing **physiotherapist** turning clinical and everyday problems into shipped mobile products.
+- Solo developer with **30 production apps** published on [Google Play](https://play.google.com/store/apps/developer?id=Mesut+Arslan), spanning health-tech, education, utilities, and interactive 3D games — plus ongoing cross-platform iOS ports.
+- Building rapidly with modern AI coding workflows and expanding into **Grok / xAI** integrations.
+- Most commercial app repositories are private; live builds are linked below.
 
 ---
 
-### One Cikan Urunler
+### Selected Live Apps
 
-| Proje | Rol | Kisa Aciklama |
+| App | Category | Description |
 |---|---|---|
-| [ProGonyometre](https://github.com/mesutarslan44/ProGonyometre) | Mobile health tool | Telefon sensorleriyle eklem hareket acikligi olcumu |
-| [fizyoterapi-gorev](https://github.com/mesutarslan44/fizyoterapi-gorev) | Internal ops dashboard | Gorev dagilimi, izin takibi ve ekip koordinasyonu |
-| [mesutborsabist30](https://github.com/mesutarslan44/mesutborsabist30) | Fintech dashboard | BIST 30 odakli sinyal ve piyasa takip urunu |
-| [IcGoru](https://github.com/mesutarslan44/IcGoru) | Wellbeing app | Duygu takibi ve oz-farkindalik odakli mobil urun |
-| [SmileHeroExpo](https://github.com/mesutarslan44/SmileHeroExpo) | Habit app | Dis fircalama aliskanligini destekleyen oyunlastirilmis uygulama |
-| [SnakePlanet](https://github.com/mesutarslan44/SnakePlanet) | Mobile game | Klasik yilan fikrini daha cilali mobil deneyime ceviren oyun |
+| **[PhysioHomeRx: Exercise Builder](https://play.google.com/store/apps/details?id=com.marslan.physiohomerx)** | Health-Tech | Structured home exercise prescription builder for physiotherapy |
+| **[AngleMeter: Level & Protractor](https://play.google.com/store/apps/details?id=com.fizyoterapistmesutarslan.ProGonyometre)** | Health-Tech / Utility | Sensor-based digital goniometer and protractor for joint ROM measurement |
+| **[BİLSEM Hazırlık Zeka Oyunları](https://play.google.com/store/apps/details?id=com.mathfunkids.app)** | Education | Math and logic games for kids with achievements and progress tracking |
+| **[Kelime Hazinesi](https://play.google.com/store/apps/details?id=com.kelimehazinesi.app)** | Education | Daily vocabulary learning and practice companion |
+| **[Shahane: Learn Chess in 3D](https://play.google.com/store/apps/details?id=com.fizyoterapistmesutarslan.GezginSudoku)** | 3D / Education | Interactive 3D chess learning app |
+| **[Fair Draw: Spin Wheel & Picker](https://play.google.com/store/apps/details?id=com.fizyoterapistmesutarslan.KuraCek)** | Utility | Random picker, spin wheel, and giveaway tool |
+| **[Taxi Driver: Istanbul Stories](https://play.google.com/store/apps/details?id=com.taksici.istanbulhikayeleri)** | Game | Story-driven mobile game set in Istanbul |
+| **[Nefes Al](https://play.google.com/store/apps/details?id=com.nefesal.app)** | Wellbeing | Guided daily breathing exercises |
+
+*Browse all published apps on the [Google Play Developer Page](https://play.google.com/store/apps/developer?id=Mesut+Arslan).*
 
 ---
 
+### Tech Stack
 
-
-
-### Vitrin Ekranlari
-
-<p align="center">
-  <img src="./docs/showcase/progonyometre-1.jpg" alt="ProGonyometre" width="30.5%" />
-  <img src="./docs/showcase/icgoru-1.jpg" alt="IcGoru" width="30.5%" />
-  <img src="./docs/showcase/snakeplanet-1.png" alt="SnakePlanet" width="30.5%" />
-</p>
-
-<p align="center">
-  <img src="./docs/showcase/namazrehberim-1.jpg" alt="NamazRehberim Pro" width="22.8%" />
-  <img src="./docs/showcase/bilsem-1.jpg" alt="Bilsem Matematik" width="22.8%" />
-  <img src="./docs/showcase/galaksi-1.png" alt="Galaksi Fatihi" width="22.8%" />
-  <img src="./docs/showcase/yasin-1.jpg" alt="Yasin" width="22.8%" />
-</p>
-
-<p align="center">
-  <img src="./docs/showcase/kolaytelefon-1.jpg" alt="Kolay Telefon" width="46.2%" />
-  <img src="./docs/showcase/progonyometre-2.jpg" alt="ProGonyometre detail" width="46.2%" />
-</p>
-
-<p align="center">
-  <img src="./docs/showcase/icgoru-2.jpg" alt="IcGoru detail" width="22.8%" />
-  <img src="./docs/showcase/snakeplanet-2.png" alt="SnakePlanet detail" width="22.8%" />
-  <img src="./docs/showcase/namazrehberim-2.jpg" alt="NamazRehberim Pro detail" width="22.8%" />
-  <img src="./docs/showcase/bilsem-2.jpg" alt="Bilsem Matematik detail" width="22.8%" />
-</p>
-
-<p align="center">
-  <img src="./docs/showcase/galaksi-2.png" alt="Galaksi Fatihi detail" width="30.5%" />
-  <img src="./docs/showcase/yasin-2.jpg" alt="Yasin detail" width="30.5%" />
-  <img src="./docs/showcase/kolaytelefon-2.jpg" alt="Kolay Telefon detail" width="30.5%" />
-</p>
+- **Mobile:** React Native, Expo, TypeScript, JavaScript, Android, iOS
+- **Web & Scripting:** HTML, CSS, Python, Cloudflare
+- **Focus Areas:** Health-tech & clinical tools, consumer mobile apps, AI-assisted workflows, internal ops dashboards
 
 ---
 
-### Teknoloji Yiginim
+### Contact
 
-<div align="center">
-
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
-
-</div>
-
----
-
-<div align="center">
-
-**Saglik ve yazilimi bulusturan, urun odakli projeler gelistiriyorum.**
-
-</div>
+Find me on [X (`@Fzt_Mesut`)](https://x.com/Fzt_Mesut) or visit [mesutarslan44.github.io](https://mesutarslan44.github.io).
