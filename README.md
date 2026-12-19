@@ -23,6 +23,14 @@ Building practical mobile apps, health-tech tools, and AI-assisted products ship
 
 ---
 
+### Open Source
+
+| Project | Stack | Description |
+|---|---|---|
+| **[grok-physio-rx](https://github.com/mesutarslan44/grok-physio-rx)** | TypeScript · xAI Responses API | Zero-dependency CLI & library for structured physiotherapy home exercise plans with deterministic EN/TR red-flag screening |
+
+---
+
 ### Selected Live Apps
 
 | App | Category | Description |
